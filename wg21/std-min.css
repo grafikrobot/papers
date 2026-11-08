@@ -48,6 +48,12 @@ span.chg {
 	margin-bottom: 0.25em;
 }
 
+#preamble div.dlist dl dt,
+#preamble div.dlist dl dd,
+#preamble div.dlist dl dd p {
+	margin-bottom: 0;
+}
+
 /* Admonition Icons: Use simple, large, colored, glyphs for icons. Requires
 specifying the caption symbol properties:
 
