@@ -1,0 +1,70 @@
+= Clarification to "Returning C++26 for the Evaluation It Skipped"
+:copyright: Copyright René Ferdinand Rivera Morell
+:email: grafikrobot@gmail.com
+:authors: René Ferdinand Rivera Morell
+:audience: LWG
+:revdate: {docdate}
+:version-label!:
+:reproducible:
+:nofooter:
+:sectanchors:
+:sectnums:
+:sectnumlevels: 5
+:source-highlighter: rouge
+:source-language: c++
+:toc: left
+:toclevels: 2
+:caution-caption: ⚑
+:important-caption: ‼
+:note-caption: ℹ
+:tip-caption: ☀
+:warning-caption: ⚠
+:table-caption: Table
+
+++++
+<style>
+include::../std-min.css[]
+</style>
+++++
+
+Document number: :: ISO/IEC/JTC1/SC22/WG21/{revnumber}
+Date: :: {revdate}
+Audience: :: {audience}
+Reply-to: :: {author}, {email}
+Project: :: ISO/IEC JTC1/SC22/WG21 14882: Programming Language — {CPP}
+
+== P4238R0 Returning {CPP}26 for the Evaluation It Skipped
+
+The P4238R0 paper includes the following statement:
+
+[quote]
+____
+The {CPP} Alliance's position is that the National Bodies should
+vote No, with technical comments, on the {CPP}26 DIS ballot as ISO/IEC
+Directives Part 1, clause 2.6.2 provides for this scenario, which would return
+the draft to the committee and allow for the Contracts design to receive the
+technical evaluation it skipped.
+____
+
+It has additional statements that aim to express a position by "The {CPP}
+Alliance".
+
+Those statements are inaccurate. The stated positions are not the views of
+everyone that works for, or is associated with, the {CPP} Alliance. The
+statements are, at minimum, the position of the authors in the paper. Other
+members of the {CPP} Alliance may, and do, hold different positions.
+
+== P4334R0 P2900 Contracts’ fundamental flaws
+
+The P4334R0 references an external document ("{CPP}26 Needs To Go Back” --
+https://cppalliance.org/pdf/alliance-nb-petition.pdf) that states:
+
+[quote]
+____
+The {CPP} Alliance asks you to send {CPP}26 back: vote No on the DIS ballot,
+with technical comments, as the Directives unconditionally provide.
+____
+
+The statements in that linked document are inaccurate. The stated positions are
+not the views of everyone that works for, or is associated with, the {CPP}
+Alliance.
