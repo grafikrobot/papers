@@ -1,0 +1,265 @@
+= C++ White Paper Train, IS Snapshots
+:copyright: Copyright René Ferdinand Rivera Morell
+:email: grafikrobot@gmail.com
+:authors: René Ferdinand Rivera Morell
+:audience: WG21
+:revdate: {docdate}
+:version-label!:
+:reproducible:
+:nofooter:
+:sectanchors:
+:sectnums:
+:sectnumlevels: 5
+:toc: right
+:toclevels: 2
+:revnumber: PXXXXR0
+:icons: font
+
+++++
+<style>
+include::../std-min.css[]
+</style>
+++++
+
+Document: :: ISO/IEC/JTC1/SC22/WG21/{revnumber}
+Date: :: {revdate}
+Audience: :: {audience}
+Reply-to: :: {author}, {email}
+Project: :: ISO/IEC JTC1/SC22/WG21 14882: Programming Language — {CPP}
+
+== Abstract
+
+We propose that WG21 publish {CPP} as a White Paper (WP) on a regular train,
+and publish an International Standard (IS) as a periodic snapshot of that train.
+
+. Publish {CPP}26 as a WP as soon as the WG21 plenary approves its content.
+
+. From then on, publish a new {CPP} WP every 12 months (or 6 months), containing
+whatever the current draft has agreed to.
+
+. Every 6 years, publish an IS that subsumes the latest WP at that time.
+
+This is an additional option to those in P4454R0.
+footnote:[P4454R0, _When a language's creator and its owners strongly disagree_, Herb Sutter, 2026-10-31.]
+
+== Revision History
+
+=== Revision 0 (November 2026)
+
+Initial text.
+
+== Motivation
+
+P4454R0 observes that the {CPP}26 DIS failed because the language's creator and
+its maintainers disagreed; and that the National Bodies (NBs) weighed the
+creator's opinion over WG21's consensus. We don´t take a position on who is
+right about contracts. We take the position that the *process* made this outcome
+possible and the *process* needs to change.
+
+=== Technical evaluation versus political decision
+
+The ISO ballot is a single, all-or-nothing event, currently done every three
+years. Everything WG21 has built into the working draft since the last ballot is
+subject to approval all at once. Resulting in features being judged less by how
+they work and more by who supports it, how many NBs can be lobbied, and how the
+vote count falls. Resulting in a political valuation, instead of a technical
+evaluation.
+
+We want WG21 to make technical evidenced decisions. For {CPP} the evidence that
+matters comes from implementations, deployment, and use. But the three year ISO
+cycle only delivers that evidence after the decision was made.
+
+A regular WP train changes this:
+
+* A feature ships in a WP when WG21 has consensus that it´s ready. It does not
+wait for the ISO ballot.
+
+* Users and implementers exercise it for months, not years, before the next
+decision on it.
+
+* Problems become regular bug reports and WP corrections. They don´t become
+reasons for the ballot to fail.
+
+* A mistake costs, at best, one WP train cycle to fix. It doesn´t cost a whole
+edition.
+
+* A concern like "this is a mistake" becomes something we can test. P4454R0 asks
+both sides on contracts for exactly that: measurable evidence.
+
+* By the time an IS is published, its content has been in use for years. The IS
+records settled practice and avoids the gamble on unproven design.
+
+This allows WG21 to break out of the pattern of political decisions that is now
+prevalent in the ISO process. Decisions return to where technical people are
+best qualified to make them.
+
+=== Benefits
+
+The {CPP} community gets specifications faster, and incrementally::
+Today a feature approved in 2026 may not reach a published standard until 2029.
+And may not get an implementation until 2030. And may not see significant usage
+until 2033. Under this proposal it reaches a published WP within a year of
+approval. Implementations become possible quickly afterwards. And users can
+potentially use features, and give feedback, soon after approval.
+
+The specification is no longer officially behind a pay wall::
+WPs are published by WG21, directly. The normative reference for {CPP} is free
+to read, link to, and quote. This opens participation in the process to a wider
+audience, at multiple levels.
+
+More feedback on features, because implementation is incremental::
+Smaller releases are easier to implement. Implementers can adopt and ship
+features as they are specified. Each WP gives us implementation reports, bug
+reports, and field experience on a small delta.
+
+We respond to problems and changing circumstances faster::
+Defects and design errors are fixed in the next WP, not in the next edition. New
+circumstances, such as new safety requirements or new hardware, can be addressed
+on a short horizon.
+
+Less bureaucracy::
+A WP has no ISO project stages, no committee draft ballot, no DIS ballot, no NB
+comment compilation, and no ballot resolution meetings. Publication only
+requires WG21 approval and a simple SC22 vote. Time spent on process goes back
+to technical work maximizing the value of {CPP}.
+
+No repeated arguments with ISO editing on form::
+Paragraph numbering, house style, and tooling (such as required use of Word) are
+matters for WG21 to decide for the WP. Instead of haggling with ISO to get
+approval for what best fit the {CPP} specification.
+
+Less burden on ISO management::
+ISO management deal with WG21 less often, and possibly only for the single,
+predictable IS deliverable. A routine IS snapshot is a lighter ask than an
+edition that is contested. This helps our relationship with ISO that comes from
+reducing the risk of the IS.
+
+Stability and the single WP train::
+The single WP train, with IS snapshots, affords a balance of specification
+stability and progress that implementers and users can rely on. Implementations
+continue to track a single route. But also have more time to implement the
+stable IS snapshots. User get features quicker from the WPs. But can choose to
+adopt the stable IS snapshot.
+
+== Proposal
+
+=== Overview
+
+[cols="1,2,2", options="header"]
+|===
+| Publication | Cadence | Content
+
+| White Paper
+| Every 12 months (or 6)
+| The working draft as agreed by WG21 at a publication plenary.
+
+| International Standard
+| Every 6 years
+| A single reference (or copy) that subsumes the latest WP.
+|===
+
+=== {CPP}26 White Paper
+
+WG21 publishes {CPP}26 as a WP as soon as possible. The content is the working
+draft that WG21 plenary approves, which P4454R0 expects to be complete at
+Búzios. This is irrespective of whether contracts are in that content, or not.
+
+Publishing the {CPP}26 WP does not need a DIS ballot. And work towards an
+eventual IS can continue.
+
+=== Train model
+
+We follow the train model that WG21 already uses. We ship what is ready, not
+what we hope to have.
+
+. At each publication point, the WP contains the current draft.
+
+. Features that have no consensus at that point wait for the next train.
+
+. A feature that proves to be a mistake is corrected in a later WP by WG21
+consensus.
+
+WPs are not an obligation to implement features, as already is the practice.
+Implementers adopt the WP features at their pace, as they currently do. The IS
+then becomes a long term compatibility target.
+
+=== International Standard snapshot
+
+Every 6 years, WG21 produces a single IS that subsumes the latest WP at the
+time. The IS is a consolidation of features that have been published, and used,
+for years. We expect the IS approval to be a review on the whole, and not a
+re-litigation of each feature.
+
+The IS keeps ISO/IEC 14882 as the formal vehicle for those who require an ISO
+standard. How the IS is published (through ISO, or as a national standard) is
+the subject of the options in P4454R0, is not changed by this proposal and would
+need further and separate consideration.
+
+////
+=== Relationship to P4454R0
+
+P4454R0 lists options A to F. This proposal is a further option but closest to
+Option F:
+
+[quote, P4454R0 Section 4.2, Option F]
+____
+Option E plus investigate continuing work within one NB (e.g., ANSI/INCITS) or
+the Linux Foundation, where all experts are equal.
+____
+
+Option E lets NBs that want {CPP}26 to publish it as a national standard. Option
+F goes further and reduces the power asymmetry that lets a small group veto a
+consensus. Both address the concern that this repeats on future ballots.
+
+This proposal adds the following to Option F:
+
+. *A concrete product.* Option F describes where WG21 does its work. This
+proposal describes what WG21 publishes, and when.
+
+. *No repeated ballots.* In Option F, the consensus of all experts, not a
+ballot, determines the content of each WP. The same is true for each IS
+snapshot.
+
+. *Low risk of the same failure.* The 6 year IS ballot is held on content
+already in use. It becomes harder for a ballot to turn on a contested
+prediction.
+
+. *An incremental path.* The first step, the {CPP}26 WP, can be done now,
+whichever home WG21 chooses. The move to an open NB or the Linux Foundation can
+follow, or not, without delaying it.
+
+Where this proposal differs from Option F:
+
+* It does not require leaving ISO. The IS snapshot keeps the ISO route open.
+
+* It does not depend on Bjarne's agreement, as Options B, C, and D do. It does
+depend on WG21 consensus.
+
+This proposal can be combined with Option E. NBs that want a national standard
+of a given WP can adopt it as they adopt published ISO standards today.
+////
+
+=== Requirements and open questions
+
+. *Cadence.* 12 months, 6 months, or perhaps 4 to match the meeting schedule. We
+suggest starting at 12 months and revisiting when the process is settled.
+
+. *Naming.* Each WP needs a stable, citable name. For example, _{CPP}26.11_ for
+the first, and then a year-month-based name similar to feature test macros to
+depend on the cadence.
+
+. *Implementer load.* Implementers do not need to track every WP. They can rely
+on the feature test macros. But this needs discussion with implementers for how
+they wish to adjust to the model.
+
+. *Process.* Design approval in EWG/LEWG and wording approval in CWG/LWG
+continue as we do today. The change is in what happens after plenary approval.
+
+== Acknowledgements
+
+Thanks to those that provided feedback on early drafts. No, I'm not naming
+names, as I am entirely to blame for the content.
+
+Yes, Claude (Anthropic) was used to aid in writing this proposal. I know, shame
+on me. In solace, I did minimize its involvement and reviewed/edited/rewrote
+much of it.
