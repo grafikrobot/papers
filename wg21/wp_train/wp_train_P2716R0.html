@@ -7,7 +7,7 @@
 <meta name="generator" content="Asciidoctor 2.0.26">
 <meta name="author" content="René Ferdinand Rivera Morell">
 <meta name="copyright" content="Copyright René Ferdinand Rivera Morell">
-<title>C++ White Paper Train, IS Snapshots</title>
+<title>C++ White Paper Train</title>
 <style>
 @import url(https://fonts.googleapis.com/css?family=Varela+Round|Open+Sans:400italic,600italic,400,600|Ubuntu+Mono:400);
 /*! normalize.css v2.1.2 | MIT License | git.io/normalize */
@@ -753,12 +753,12 @@ pre.pygments.highlight { background-color: rgba(16, 195, 196, 0.05); }
 </head>
 <body class="article toc2 toc-right">
 <div id="header">
-<h1>C++ White Paper Train, IS Snapshots</h1>
+<h1>C++ White Paper Train</h1>
 <div class="details">
 <span id="author" class="author">René Ferdinand Rivera Morell</span><br>
 <span id="email" class="email"><a href="mailto:grafikrobot@gmail.com">grafikrobot@gmail.com</a></span><br>
 <span id="revnumber"> P2716R0,</span>
-<span id="revdate">2026-11-08</span>
+<span id="revdate">2026-12-14</span>
 </div>
 <div id="toc" class="toc2">
 <div id="toctitle">Table of Contents</div>
@@ -769,22 +769,18 @@ pre.pygments.highlight { background-color: rgba(16, 195, 196, 0.05); }
 <li><a href="#_revision_0_november_2026">2.1. Revision 0 (November 2026)</a></li>
 </ul>
 </li>
-<li><a href="#_motivation">3. Motivation</a>
-<ul class="sectlevel2">
-<li><a href="#_technical_evaluation_versus_political_decision">3.1. Technical evaluation versus political decision</a></li>
-<li><a href="#_benefits">3.2. Benefits</a></li>
-</ul>
-</li>
+<li><a href="#_motivation">3. Motivation</a></li>
 <li><a href="#_proposal">4. Proposal</a>
 <ul class="sectlevel2">
 <li><a href="#_overview">4.1. Overview</a></li>
-<li><a href="#_c26_white_paper">4.2. C&#43;&#43;26 White Paper</a></li>
-<li><a href="#_train_model">4.3. Train model</a></li>
-<li><a href="#_international_standard_snapshot">4.4. International Standard snapshot</a></li>
-<li><a href="#_requirements_and_open_questions">4.5. Requirements and open questions</a></li>
+<li><a href="#_white_paper_train_model">4.2. White Paper Train Model</a></li>
+<li><a href="#_international_standard_snapshot">4.3. International Standard Snapshot</a></li>
 </ul>
 </li>
-<li><a href="#_acknowledgements">5. Acknowledgements</a></li>
+<li><a href="#_rationale">5. Rationale</a></li>
+<li><a href="#_benefits">6. Benefits</a></li>
+<li><a href="#_questions">7. Questions</a></li>
+<li><a href="#_acknowledgements">8. Acknowledgements</a></li>
 </ul>
 </div>
 </div>
@@ -922,7 +918,7 @@ specifying the caption symbol properties:
 </dd>
 <dt class="hdlist1">Date: </dt>
 <dd>
-<p>2026-11-08</p>
+<p>2026-12-14</p>
 </dd>
 <dt class="hdlist1">Audience: </dt>
 <dd>
@@ -944,26 +940,9 @@ specifying the caption symbol properties:
 <h2 id="_abstract"><a class="anchor" href="#_abstract"></a>1. Abstract</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>We propose that WG21 publish C&#43;&#43; as a White Paper (WP) on a regular train,
-and publish an International Standard (IS) as a periodic snapshot of that train.</p>
-</div>
-<div class="olist arabic">
-<ol class="arabic">
-<li>
-<p>Publish C&#43;&#43;26 as a WP as soon as the WG21 plenary approves its content.</p>
-</li>
-<li>
-<p>From then on, publish a new C&#43;&#43; WP every 12 months (or 6 months), containing
-whatever the current draft has agreed to.</p>
-</li>
-<li>
-<p>Every 6 years, publish an IS that subsumes the latest WP at that time.</p>
-</li>
-</ol>
-</div>
-<div class="paragraph">
-<p>This is an additional option to those in P4454R0.
-<sup class="footnote">[<a id="_footnoteref_1" class="footnote" href="#_footnotedef_1" title="View footnote.">1</a>]</sup></p>
+<p>We propose that WG21 move the publication of C&#43;&#43; to a White Paper (WP) on a
+short regular train schedule, and publish International Standard (IS) editions
+on a longer stable release of WPs.</p>
 </div>
 </div>
 </div>
@@ -973,7 +952,8 @@ whatever the current draft has agreed to.</p>
 <div class="sect2">
 <h3 id="_revision_0_november_2026"><a class="anchor" href="#_revision_0_november_2026"></a>2.1. Revision 0 (November 2026)</h3>
 <div class="paragraph">
-<p>Initial text.</p>
+<p>Initial text, but freshly written to account for events at the Búzios, 2026,
+meeting.</p>
 </div>
 </div>
 </div>
@@ -982,130 +962,41 @@ whatever the current draft has agreed to.</p>
 <h2 id="_motivation"><a class="anchor" href="#_motivation"></a>3. Motivation</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>P4454R0 observes that the C&#43;&#43;26 DIS failed because the language&#8217;s creator and
-its maintainers disagreed; and that the National Bodies (NBs) weighed the
-creator&#8217;s opinion over WG21&#8217;s consensus. We don´t take a position on who is
-right about contracts. We take the position that the <strong>process</strong> made this outcome
-possible and the <strong>process</strong> needs to change.</p>
-</div>
-<div class="sect2">
-<h3 id="_technical_evaluation_versus_political_decision"><a class="anchor" href="#_technical_evaluation_versus_political_decision"></a>3.1. Technical evaluation versus political decision</h3>
-<div class="paragraph">
-<p>The ISO ballot is a single, all-or-nothing event, currently done every three
-years. Everything WG21 has built into the working draft since the last ballot is
-subject to approval all at once. Resulting in features being judged less by how
-they work and more by who supports it, how many NBs can be lobbied, and how the
-vote count falls. Resulting in a political valuation, instead of a technical
-evaluation.</p>
-</div>
-<div class="paragraph">
-<p>We want WG21 to make technical evidenced decisions. For C&#43;&#43; the evidence that
-matters comes from implementations, deployment, and use. But the three year ISO
-cycle only delivers that evidence after the decision was made.</p>
-</div>
-<div class="paragraph">
-<p>A regular WP train changes this:</p>
+<p>After the events of the failed initial C&#43;&#43;26 DIS it is clear that we need to
+reconsider the process by which we develop and implement the C&#43;&#43;
+specification. The current process suffers from a variety of drawbacks:</p>
 </div>
 <div class="ulist">
 <ul>
 <li>
-<p>A feature ships in a WP when WG21 has consensus that it´s ready. It does not
-wait for the ISO ballot.</p>
+<p>Extreme feature pressure to not miss a release.</p>
 </li>
 <li>
-<p>Users and implementers exercise it for months, not years, before the next
-decision on it.</p>
+<p>Low opportunity for implementation experience.</p>
 </li>
 <li>
-<p>Problems become regular bug reports and WP corrections. They don´t become
-reasons for the ballot to fail.</p>
+<p>High risk of failure to release from narrow approval points.</p>
 </li>
 <li>
-<p>A mistake costs, at best, one WP train cycle to fix. It doesn´t cost a whole
-edition.</p>
+<p>Slow reaction to changes in ecosystem (users and implementers).</p>
 </li>
 <li>
-<p>A concern like "this is a mistake" becomes something we can test. P4454R0 asks
-both sides on contracts for exactly that: measurable evidence.</p>
-</li>
-<li>
-<p>By the time an IS is published, its content has been in use for years. The IS
-records settled practice and avoids the gamble on unproven design.</p>
+<p>High administrative overhead per release.</p>
 </li>
 </ul>
 </div>
 <div class="paragraph">
-<p>This allows WG21 to break out of the pattern of political decisions that is now
-prevalent in the ISO process. Decisions return to where technical people are
-best qualified to make them.</p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_benefits"><a class="anchor" href="#_benefits"></a>3.2. Benefits</h3>
-<div class="dlist">
-<dl>
-<dt class="hdlist1">The C&#43;&#43; community gets specifications faster, and incrementally</dt>
-<dd>
-<p>Today a feature approved in 2026 may not reach a published standard until 2029.
-And may not get an implementation until 2030. And may not see significant usage
-until 2033. Under this proposal it reaches a published WP within a year of
-approval. Implementations become possible quickly afterwards. And users can
-potentially use features, and give feedback, soon after approval.</p>
-</dd>
-<dt class="hdlist1">The specification is no longer officially behind a pay wall</dt>
-<dd>
-<p>WPs are published by WG21, directly. The normative reference for C&#43;&#43; is free
-to read, link to, and quote. This opens participation in the process to a wider
-audience, at multiple levels.</p>
-</dd>
-<dt class="hdlist1">More feedback on features, because implementation is incremental</dt>
-<dd>
-<p>Smaller releases are easier to implement. Implementers can adopt and ship
-features as they are specified. Each WP gives us implementation reports, bug
-reports, and field experience on a small delta.</p>
-</dd>
-<dt class="hdlist1">We respond to problems and changing circumstances faster</dt>
-<dd>
-<p>Defects and design errors are fixed in the next WP, not in the next edition. New
-circumstances, such as new safety requirements or new hardware, can be addressed
-on a short horizon.</p>
-</dd>
-<dt class="hdlist1">Less bureaucracy</dt>
-<dd>
-<p>A WP has no ISO project stages, no committee draft ballot, no DIS ballot, no NB
-comment compilation, and no ballot resolution meetings. Publication only
-requires WG21 approval and a simple SC22 vote. Time spent on process goes back
-to technical work maximizing the value of C&#43;&#43;.</p>
-</dd>
-<dt class="hdlist1">No repeated arguments with ISO editing on form</dt>
-<dd>
-<p>Paragraph numbering, house style, and tooling (such as required use of Word) are
-matters for WG21 to decide for the WP. Instead of haggling with ISO to get
-approval for what best fit the C&#43;&#43; specification.</p>
-</dd>
-<dt class="hdlist1">Less burden on ISO management</dt>
-<dd>
-<p>ISO management deal with WG21 less often, and possibly only for the single,
-predictable IS deliverable. A routine IS snapshot is a lighter ask than an
-edition that is contested. This helps our relationship with ISO that comes from
-reducing the risk of the IS.</p>
-</dd>
-<dt class="hdlist1">Stability and the single WP train</dt>
-<dd>
-<p>The single WP train, with IS snapshots, affords a balance of specification
-stability and progress that implementers and users can rely on. Implementations
-continue to track a single route. But also have more time to implement the
-stable IS snapshots. User get features quicker from the WPs. But can choose to
-adopt the stable IS snapshot.</p>
-</dd>
-</dl>
-</div>
+<p>We need a process that better serves C&#43;&#43; community.</p>
 </div>
 </div>
 </div>
 <div class="sect1">
 <h2 id="_proposal"><a class="anchor" href="#_proposal"></a>4. Proposal</h2>
 <div class="sectionbody">
+<div class="paragraph">
+<p>This proposal aims to resolve the above drawbacks with a minimal adjustment to
+how we publish the C&#43;&#43; specification.</p>
+</div>
 <div class="sect2">
 <h3 id="_overview"><a class="anchor" href="#_overview"></a>4.1. Overview</h3>
 <table class="tableblock frame-all grid-all stretch">
@@ -1124,7 +1015,7 @@ adopt the stable IS snapshot.</p>
 <tbody>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock">White Paper</p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Every 12 months (or 6)</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Every 12 months</p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">The working draft as agreed by WG21 at a publication plenary.</p></td>
 </tr>
 <tr>
@@ -1136,79 +1027,59 @@ adopt the stable IS snapshot.</p>
 </table>
 </div>
 <div class="sect2">
-<h3 id="_c26_white_paper"><a class="anchor" href="#_c26_white_paper"></a>4.2. C&#43;&#43;26 White Paper</h3>
+<h3 id="_white_paper_train_model"><a class="anchor" href="#_white_paper_train_model"></a>4.2. White Paper Train Model</h3>
 <div class="paragraph">
-<p>WG21 publishes C&#43;&#43;26 as a WP as soon as possible. The content is the working
-draft that WG21 plenary approves, which P4454R0 expects to be complete at
-Búzios. This is irrespective of whether contracts are in that content, or not.</p>
-</div>
-<div class="paragraph">
-<p>Publishing the C&#43;&#43;26 WP does not need a DIS ballot. And work towards an
-eventual IS can continue.</p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_train_model"><a class="anchor" href="#_train_model"></a>4.3. Train model</h3>
-<div class="paragraph">
-<p>We follow the train model that WG21 already uses. We ship what is ready, not
-what we hope to have.</p>
+<p>Instead of the prolonged process of collecting changes in the working draft for
+between two to three years followed by a year of National Body comments and
+voting for the eventual publication of the IS.. This proposal would alter that
+train model by:</p>
 </div>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>At each publication point, the WP contains the current draft.</p>
+<p>Each meeting would continue to apply changes to the working draft.</p>
 </li>
 <li>
-<p>Features that have no consensus at that point wait for the next train.</p>
+<p>At one meeting each year WG21 would vote to forward a white paper, with an
+appropriate vote, to SC22 for consideration and voting by National Bodies.</p>
 </li>
 <li>
-<p>A feature that proves to be a mistake is corrected in a later WP by WG21
-consensus.</p>
+<p>On approval the White Paper would be posted to the SC22 collection of WPs.</p>
+</li>
+<li>
+<p>In the case of a National Body disapproval to publish the White Paper WG21
+would consider and address any comments for the next WP cycle.</p>
 </li>
 </ol>
 </div>
 <div class="paragraph">
-<p>WPs are not an obligation to implement features, as already is the practice.
-Implementers adopt the WP features at their pace, as they currently do. The IS
-then becomes a long term compatibility target.</p>
+<p>A key aspect of this train cycle is that it does not stop if there are bumps.
+WG21 continues to make progress and adjust to the community.</p>
 </div>
 </div>
 <div class="sect2">
-<h3 id="_international_standard_snapshot"><a class="anchor" href="#_international_standard_snapshot"></a>4.4. International Standard snapshot</h3>
+<h3 id="_international_standard_snapshot"><a class="anchor" href="#_international_standard_snapshot"></a>4.3. International Standard Snapshot</h3>
 <div class="paragraph">
-<p>Every 6 years, WG21 produces a single IS that subsumes the latest WP at the
-time. The IS is a consolidation of features that have been published, and used,
-for years. We expect the IS approval to be a review on the whole, and not a
-re-litigation of each feature.</p>
+<p>In addition to the White Papers, WG21 would produce consistent International
+Standard editions of the existing ISO/IE 14882 standard. Each of those IS
+editions would come directly from the content of the WPs.</p>
 </div>
-<div class="paragraph">
-<p>The IS keeps ISO/IEC 14882 as the formal vehicle for those who require an ISO
-standard. How the IS is published (through ISO, or as a national standard) is
-the subject of the options in P4454R0, is not changed by this proposal and would
-need further and separate consideration.</p>
-</div>
-</div>
-<div class="sect2">
-<h3 id="_requirements_and_open_questions"><a class="anchor" href="#_requirements_and_open_questions"></a>4.5. Requirements and open questions</h3>
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p><strong>Cadence.</strong> 12 months, 6 months, or perhaps 4 to match the meeting schedule. We
-suggest starting at 12 months and revisiting when the process is settled.</p>
+<p>Every 6 years WG21 would produce a snapshot 14882 IS.</p>
 </li>
 <li>
-<p><strong>Naming.</strong> Each WP needs a stable, citable name. For example, <em>C&#43;&#43;26.11</em> for
-the first, and then a year-month-based name similar to feature test macros to
-depend on the cadence.</p>
+<p>The IS would <strong>only</strong> be a "rebranding" of a chosen, and previously agreed upon,
+WP.</p>
 </li>
 <li>
-<p><strong>Implementer load.</strong> Implementers do not need to track every WP. They can rely
-on the feature test macros. But this needs discussion with implementers for how
-they wish to adjust to the model.</p>
+<p>The approval process would be as minimal as possible. That is it would skip
+all the optional stages of development and start at the "Enquiry stage".</p>
 </li>
 <li>
-<p><strong>Process.</strong> Design approval in EWG/LEWG and wording approval in CWG/LWG
-continue as we do today. The change is in what happens after plenary approval.</p>
+<p>It <em>would</em> go through the regular NB approval process for an IS starting at
+the "Enquiry stage".</p>
 </li>
 </ol>
 </div>
@@ -1216,16 +1087,196 @@ continue as we do today. The change is in what happens after plenary approval.</
 </div>
 </div>
 <div class="sect1">
-<h2 id="_acknowledgements"><a class="anchor" href="#_acknowledgements"></a>5. Acknowledgements</h2>
+<h2 id="_rationale"><a class="anchor" href="#_rationale"></a>5. Rationale</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>There are various aspects that this proposal attempts to address. Each aspect of
+our motivation is addressed:</p>
+</div>
+<div class="dlist">
+<dl>
+<dt class="hdlist1">Feature pressure on release</dt>
+<dd>
+<p>Because of our current "short" and "long" IS
+development cycle there is significant pressure to rush features into a release.
+We have a relatively small amount of time to get new feature specification
+written, implemented, tested, and considered. While we also have a relatively
+long time frame between the releases themselves. Essentially we have picked the
+worse temporal sweet-spot for this kind of development. What this proposal does
+is shorten the time between publications. This relieves pressure as the horizon
+to wait for the next opportunity is only "next year". The change also relieves
+the pressure of delays or approval failure. Again, a failure only means that one
+can wait a shorter time to adjust to feedback.</p>
+</dd>
+<dt class="hdlist1">Low opportunity for implementation experience</dt>
+<dd>
+<p>Because of the process of C&#43;&#43;
+tools implementation our current model makes it challenging for implementors to
+commit to anything except official releases. This results in the wider C&#43;&#43;
+ecosystem only seeing features every three years. And even than only being able
+to adopt them some years after those releases as implementations appear. This
+results in real world experienced issues only being able to be addressed many
+years after approval and publication. THis proposal changes the time frame and
+the promise of the specification. Implementations can use the shorter time frame
+of WPs to provide the ecosystem with the functionality. WG21 can obtain usage
+experience before the specification becomes an IS. Making for a significantly
+better language in shorter time frames.</p>
+</dd>
+<dt class="hdlist1">High risk of failure to release</dt>
+<dd>
+<p>The ISO process for approving releases is
+cumbersome and narrow. Any negative result along the way creates significant
+delay. Such delays impart a penalty on not only the present release schedule,
+but also spills into future releases. This proposal accounts for failure by both
+reducing the likelihood (by involving NBs early and frequently) and by allowing
+for failure (by making it possible to skip WPs with minimal penalty). This
+proposal reduces the likelihood of failure to approve an IS as the concerns that
+NBs would raise are heard and accounted for during the various points of the WP
+process. Everyone, including NBs, get more and earlier opportunities to reveal
+issues. This change moves the IS from being at high risk of failure, to being at
+high likelihood of success.</p>
+</dd>
+<dt class="hdlist1">Slow reaction to changes in ecosystem</dt>
+<dd>
+<p>Releasing specifications every three
+year then waiting for some years of implementation (although admittedly varied)
+results in large delays in getting experiential feedback on features. It also
+means that if requirements from the ecosystem change there is a built-in large
+delay in adapting to those changes. Users don&#8217;t see their new problems addressed
+and increases their consideration of alternative solutions. This proposal
+reduces the timeframe that we can adopt. If there is some urgent change needed,
+we can compose a solution in less than a year. Implementations can quickly
+follow. And users see results soon. Obviously such a scenario means solutions
+are smaller in scope in the short term. But consistent short term solutions
+build confidence in the long term viability of the language. Opening the door to
+increased confidence in larger, longer term, features.</p>
+</dd>
+<dt class="hdlist1">High administrative overhead</dt>
+<dd>
+<p>The ISO process results in a rather large ration
+of work vs administrative time. Optimistically one third of the time for each
+current IS release is waiting on the multi-stage voting process. And while we
+continue working on future specifications there is still significant time spent
+on this process. Unfortunately we can&#8217;t remove the overhead of the ISO process
+for publishing standards, at this time. What we can do is change the ratio and
+amortize. By changing the frequency of the heavyweight IS approval process to
+once every six years we change this to at most one sixth of the development
+time. By having NBs process WPs yearly we move some of that burden as we can cut
+out some of the steps in the process and expect that the required steps to be
+frictionless.</p>
+</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_benefits"><a class="anchor" href="#_benefits"></a>6. Benefits</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>There are various benefits listed in the rationale. But there are more we gain
+by switching to publishing short timeframe WPs:</p>
+</div>
+<div class="dlist">
+<dl>
+<dt class="hdlist1">The specification is no longer officially behind a pay wall</dt>
+<dd>
+<p>WPs are published
+by SC22, directly. The specification WPs for C&#43;&#43; are free to be read, linked
+to, and quoted. This opens participation in the process to a wider audience, at
+multiple levels. <sup class="footnote" id="_footnote_sc22wps">[<a id="_footnoteref_1" class="footnote" href="#_footnotedef_1" title="View footnote.">1</a>]</sup></p>
+</dd>
+<dt class="hdlist1">More feedback on features, because implementation is incremental</dt>
+<dd>
+<p>Smaller
+releases are easier to implement. Implementers can adopt and ship features as
+they are specified. Each WP gives us implementation reports, bug reports, and
+field experience on a small delta.</p>
+</dd>
+<dt class="hdlist1">We respond to problems and changing circumstances faster</dt>
+<dd>
+<p>Defects and design
+errors are fixed in the next WP, not in the next edition. New circumstances,
+such as new safety requirements or new hardware, can be addressed on a short
+horizon.</p>
+</dd>
+<dt class="hdlist1">Less bureaucracy</dt>
+<dd>
+<p>A WP has no ISO project stages, no committee draft ballot, no
+DIS ballot, and no ballot resolution meetings. Publication only requires WG21
+approval, a vote in SC22, and approval by NBs. We don&#8217;t need more than the one
+round of voting as a failure is dealt with in the next WP cycle. The IS, at six
+years, also gets a reduced bureaucracy. The IS can skip the preliminary,
+proposal, preparatory, and committee stages as those are continuously accounted
+for with the WPs. The IS can start with the enquiry stage by sending the
+relabeled WP as the C&#43;&#43; DIS for publication approval by the NBs.</p>
+</dd>
+<dt class="hdlist1">No repeated arguments with ISO editing on form</dt>
+<dd>
+<p>For every CD and DIS that WG21
+approves the ISO editors comment that we need to follow the ISO formatting rules
+and tooling. For those times we ask for an exception to those rules. But WPs do
+not have to follow those same rules. This saves us, and ISO, time and resources
+we can use to concentrate on technical work.</p>
+</dd>
+<dt class="hdlist1">Stability and the single WP train</dt>
+<dd>
+<p>The single WP train, with IS snapshots,
+affords a balance of specification stability and progress that implementers and
+users can rely on. Implementations continue to track a single route, the WPs.
+But also have more time to implement the stable IS snapshots. Users get features
+quicker from the WPs. But can choose to adopt the stable IS snapshot if required
+for their industry.</p>
+</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_questions"><a class="anchor" href="#_questions"></a>7. Questions</h2>
+<div class="sectionbody">
+<div class="dlist">
+<dl>
+<dt class="hdlist1">Cadence: What schedule should we use for the WPs and IS?</dt>
+<dd>
+<p>The choice of yearly
+WPs with 6 year ISs strikes a balance of providing enough benefit for the
+overhead of each. This balance should be initially discussed, and potentially
+adjusted over time as we learn the balance of benefit vs overhead.</p>
+</dd>
+<dt class="hdlist1">Naming: What should name the WPs and the ISs?</dt>
+<dd>
+<p>Each WP needs a stable, citable
+name, as we currently have for the IS. The IS names are chosen for us per ISO
+rules. But like we use <code>C&#43;&#43;-YY</code> for the advertised moniker we can continue to
+use that for the WPs as they match a year. The IS would continue to use the
+edition numbering. But we would need to decide if we also use the short moniker
+for the IS. Would it cause confusion? Should we instead use a <code>C&#43;&#43;-YY.MM</code>
+moniker for WPs and reserve the <code>C&#43;&#43;-YY</code> moniker for the ISs?</p>
+</dd>
+<dt class="hdlist1">Implementer load: Will the multiple WPs overload implementer?</dt>
+<dd>
+<p>Implementers
+currently follow their own pace for the IS releases. This would not change for
+the WPs. They can continue to implement features, adjust the feature macros, and
+optionally indicate which WP or IS they fully implement. What we expect is that
+because the WPs provide for smaller incremental changes most time the end
+results in tools are more predictable hence easier to manage.</p>
+</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_acknowledgements"><a class="anchor" href="#_acknowledgements"></a>8. Acknowledgements</h2>
 <div class="sectionbody">
 <div class="paragraph">
 <p>Thanks to those that provided feedback on early drafts. No, I&#8217;m not naming
 names, as I am entirely to blame for the content.</p>
 </div>
 <div class="paragraph">
-<p>Yes, Claude (Anthropic) was used to aid in writing this proposal. I know, shame
-on me. In solace, I did minimize its involvement and reviewed/edited/rewrote
-much of it.</p>
+<p>No, Claude (Anthropic) was noy used this version. And initial, unpublished,
+version of this did use Claude for expediency. But all of the text got rewritten
+by own 10 fingers.</p>
 </div>
 </div>
 </div>
@@ -1233,7 +1284,7 @@ much of it.</p>
 <div id="footnotes">
 <hr>
 <div class="footnote" id="_footnotedef_1">
-<a href="#_footnoteref_1">1</a>. P4454R0, <em>When a language&#8217;s creator and its owners strongly disagree</em>, Herb Sutter, 2026-10-31.
+<a href="#_footnoteref_1">1</a>. ISO/IEC JTC 1/SC 22 White Papers (<a href="https://www.iso.org/committee/45202.html?view=documents" class="bare">https://www.iso.org/committee/45202.html?view=documents</a>)
 </div>
 </div>
 </body>
