@@ -246,6 +246,6 @@ results in tools are more predictable hence easier to manage.
 Thanks to those that provided feedback on early drafts. No, I'm not naming
 names, as I am entirely to blame for the content.
 
-No, Claude (Anthropic) was noy used this version. And initial, unpublished,
+No, Claude (Anthropic) was not used in this version. An initial, unpublished,
 version of this did use Claude for expediency. But all of the text got rewritten
 by own 10 fingers.
